@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="장애인등록, 국민연금 장애연금, 장기요양, 산재 장해급여 등 7개 제도의 신청 절차와 서류 안내">
+<meta name="theme-color" content="#12334c">
+<title>장애·장해 신청 가이드</title>
+<link rel="stylesheet" href="styles.css">
+<script src="data.js" defer></script>
+<script src="app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">본문 바로가기</a>
+<header><div class="wrap header"><a class="brand" href="#"><span class="logo" aria-hidden="true">✚</span>장애·장해 신청 가이드</a><nav aria-label="주 메뉴"><a href="#finder">제도 찾기</a><a href="#compare">비교표</a><a href="#forms">공식 서식</a><a href="#program-details">재평가·혜택</a><a href="#check">서류 체크리스트</a><a href="#sources">기관 안내</a><a class="nav-contact" href="#contact">문의하기</a></nav></div></header>
+<main id="main">
+<section class="hero"><div class="wrap hero-grid">
+<div class="intro"><p class="eyebrow">장애등록 · 산재보상 · 돌봄 지원</p><h1>내 상황에 맞는<br><em>장애·장해 제도</em> 찾기</h1><p class="lead">장애인등록부터 산재 장해급여까지.<br>어디에 신청하고 어떤 서류를 준비하는지 확인하세요.</p><div class="actions"><a class="primary" href="#finder">내게 맞는 제도 찾기</a><a class="secondary" href="#compare">7개 제도 비교</a></div></div>
+<div class="hero-photo"><img src="consult.jpg" alt="의료진이 태블릿으로 진료 자료를 확인하는 모습"></div>
+</div></section>
+<div class="wrap">
+<section id="detail-library" class="section"><p class="eyebrow">제도별 안내</p><h2>신청부터 인정 후 지원까지</h2><p class="muted">제도별 병원 서류, 재평가 기준, 이용 가능한 지원을 확인하세요.</p>
+<ul class="guide-directory">
+<li><a href="guides/registration.html"><strong>장애인등록</strong><span>장애유형별 서류와 복지서비스</span></a></li>
+<li><a href="guides/pension.html"><strong>국민연금 장애연금</strong><span>초진 기록, 장애등급과 지급 방식</span></a></li>
+<li><a href="guides/longterm.html"><strong>노인장기요양보험</strong><span>인정 신청, 갱신과 돌봄 급여</span></a></li>
+<li><a href="guides/workers.html"><strong>산재 장해급여</strong><span>치유 후 장해진단과 재판정</span></a></li>
+<li><a href="guides/workability.html"><strong>근로능력평가</strong><span>진단서, 판정 유효기간과 재판정</span></a></li>
+<li><a href="guides/private.html"><strong>민간보험 후유장해</strong><span>약관과 보험금 청구 준비</span></a></li>
+<li><a href="guides/devices.html"><strong>장애인보조기기 급여</strong><span>품목별 처방, 승인과 재구입</span></a></li>
+</ul></section>
+<section id="finder" class="section">
+<p class="eyebrow">상황별 안내</p><h2>어떤 도움이 필요하신가요?</h2><p class="muted">신청 목적을 고르면 담당 기관, 병원 서류, 진행 순서를 볼 수 있습니다.</p>
+<details class="guided"><summary>어떤 제도인지 모르겠어요</summary>
+<form id="guide-form">
+<fieldset><legend>현재 상황에 해당하는 항목을 모두 선택하세요.</legend><div id="guide-options" class="guide-options"></div></fieldset>
+<button class="primary" type="submit">확인할 제도 보기</button>
+</form><div id="guide-results" aria-live="polite"></div></details>
+<div class="finder"><div class="choice-box"><label for="filter">제도·서류 검색</label><input id="filter" type="search" placeholder="예: 산재, 돌봄, 복지카드"><div id="choices" class="choices"></div></div><article class="result" id="result" aria-live="polite"></article></div>
+</section>
+<section id="compare" class="section"><p class="eyebrow">제도별 비교</p><h2>신청 기관과 병원 서류 한눈에 보기</h2><p class="muted">서류 발급 전 제출처와 발급 가능한 진료과를 확인하세요.</p><div class="table-wrap" tabindex="0" aria-label="제도 비교표, 좁은 화면에서 가로로 스크롤할 수 있습니다"><table><thead><tr><th scope="col">제도</th><th scope="col">신청·청구 접수처</th><th scope="col">주요 병원 서류</th></tr></thead><tbody id="rows"></tbody></table></div></section>
+<section id="forms" class="section"><p class="eyebrow">공식 서식</p><h2>제도별 서식·구비서류 자료실</h2><p class="muted">병원에서 발급받는 서류와 신청할 때 확인할 공식 자료를 구분했습니다. 발급 전에 제출처의 최신 서식과 첨부자료를 확인하세요.</p>
+<div class="resource-toolbar"><label for="form-filter">제도 선택</label><select id="form-filter"><option value="all">전체 7개 제도</option></select><span id="form-count" aria-live="polite"></span></div><div class="sources form-grid" id="form-list"></div></section>
+<section id="program-details" class="section">
+<p class="eyebrow">제도별 상세 안내</p><h2>병원 서류·재평가·인정 후 지원</h2>
+<p class="muted">제도를 선택하면 병원에 요청할 서류와 재판정·갱신 사유, 인정 후 이용할 수 있는 지원을 확인할 수 있습니다.</p>
+<div class="resource-toolbar"><label for="detail-program">제도 선택</label><select id="detail-program"></select></div>
+<article id="detail-content" class="detail-panel"></article>
+</section>
+<section id="check" class="section prep"><div><p class="eyebrow">병원 방문 전</p><h2>서류 준비 체크리스트</h2>
+<label class="select-label" for="check-program">준비할 제도</label><select id="check-program"><option value="common">공통 준비 항목</option></select>
+<p id="progress" aria-live="polite"></p><progress id="bar" value="0" max="5" aria-label="서류 준비 진행률"></progress>
+<div class="actions"><button class="secondary" id="reset">체크 초기화</button><button class="secondary" id="print">준비 목록 인쇄</button></div></div><div class="checks" id="check-items"></div></section>
+<section id="medical-records" class="section faq">
+<p class="eyebrow">병원 발급 실무</p><h2>진료과와 원무팀에 무엇을 요청하나요?</h2>
+<p class="muted">진단 가능 시점과 제출할 진료기록 기간은 별도로 확인하세요. 아래 검사 예시는 병원에 보유 여부를 문의할 때 활용할 수 있습니다.</p>
+<details><summary>뇌졸중·뇌손상</summary><p>뇌병변장애 등록을 알아본다면 발병 시점과 치료 경과가 담긴 기록, 뇌영상 판독 결과, 보행과 일상생활동작 수행 수준을 확인할 수 있는 기록을 유형별 구비서류와 대조하세요. 수정바델지수(K-MBI) 등 기능평가를 시행했다면 평가일이 표시된 자료가 있는지 문의하세요.</p></details>
+<details><summary>척수손상·척추질환</summary><p>손상 부위와 시점이 적힌 기록, 수술기록과 영상 판독, 근력·감각 등 신경학적 검사와 보행·이동 평가를 시행했는지 확인하세요. 어떤 검사가 필요한지는 신청하는 장애유형과 제도에 따라 달라집니다.</p></details>
+<details><summary>절단·관절 손상</summary><p>수술명·수술일·절단 부위 또는 수술 부위를 확인할 수 있는 기록을 챙기세요. 관절기능이 심사 대상이면 관절운동범위(ROM) 결과가 필요한지, 어느 부위를 어떤 방식으로 측정해야 하는지 제출기관 지침을 확인하세요.</p></details>
+<details><summary>청각·시각 기능 저하</summary><p>청각장애 신청은 청력검사의 종류·횟수·시점과 필요한 검사 결과지를, 시각장애 신청은 교정시력·시야 검사 등 해당 장애유형의 항목을 확인하세요. 유형별 기준을 충족하는 진단기관과 전문의에게 발급을 요청하세요.</p></details>
+<details><summary>기록 기간, 영상 제출 방식, 봉투 처리</summary><p>접수처 안내에서 진료기록의 시작·종료 시점, 검사결과지나 영상 CD가 각각 필요한지, 원본·사본·전자제출 중 허용되는 방식을 확인하세요. 밀봉이나 변조방지 처리 지시가 있는 서식은 최신 서식과 제출기관 안내를 병원에 보여주세요.</p></details>
+<p><a href="https://www.nps.or.kr/pnsinfo/databbs/getOHAF0279M1.do?menuId=MN24000998&amp;tmpltDataSn=5911">국민연금공단 장애인등록용 유형별 구비서류 원문</a></p></section>
+<section id="device-support" class="section device-guide"><p class="eyebrow">보조기기 지원</p><h2>구입이나 대여 전, 어떤 지원을 확인하나요?</h2>
+<p class="muted">이용 자격과 필요한 품목에 따라 문의처가 달라집니다. 같은 품목을 다른 제도로 지원받고 있다면 먼저 각 담당 기관에 확인하세요.</p>
+<div class="sources form-grid">
+<article class="source"><p class="eyebrow">구입비 지원</p><h3>건강보험 장애인보조기기</h3><p>등록 장애인인 건강보험 가입자·피부양자가 대상 품목을 구입할 때 확인하는 급여입니다. 품목별로 처방, 구입 전 승인, 구입 후 검수 요건을 확인하세요.</p><a href="https://www.nhis.or.kr/static/html/wbma/c/wbmac0206_2.html">국민건강보험공단 품목별 지급 기준·절차</a></article>
+<article class="source"><p class="eyebrow">구입·대여</p><h3>장기요양 복지용구</h3><p>장기요양 인정을 받은 경우 이용 대상과 품목을 확인하세요. 복지용구 급여확인서와 실제 이용 가능한 품목을 장기요양운영센터에 문의할 수 있습니다.</p><a href="https://www.longtermcare.or.kr/npbs/">노인장기요양보험 공식 홈페이지</a></article>
+<article class="source"><p class="eyebrow">상담·평가</p><h3>지역 보조기기센터</h3><p>일상생활에 어떤 보조기기가 맞는지 상담하고 지역 센터의 서비스를 확인할 수 있습니다.</p><a href="https://www.knat.go.kr/knw/home/knat/knat_map.php">중앙보조기기센터 전국 센터 목록</a><a href="tel:16705529">보조기기 상담전화 1670-5529</a></article>
+</div>
+<details><summary>건강보험 보조기기는 어떤 순서로 준비하나요?</summary><ol>
+<li><strong>품목과 급여 요건 확인</strong> — 공단 안내에서 품목별 기준, 처방 가능 전문의, 사전 승인과 검수 여부를 확인합니다.</li>
+<li><strong>처방 및 사전 승인</strong> — 처방이 필요한 품목은 처방을 받고, 사전 승인 대상이면 공단 결과를 확인한 후 구입합니다.</li>
+<li><strong>구입과 검수</strong> — 적용되는 업소·제품 요건을 확인하고 구입 증빙을 보관합니다. 검수 대상이면 해당 확인서를 준비합니다.</li>
+<li><strong>급여비 청구</strong> — 지급청구서와 품목별 구비서류를 확인해 건강보험공단에 제출합니다.</li>
+</ol></details></section>
+<section id="follow-up" class="section faq"><p class="eyebrow">신청 후</p><h2>통지서를 받은 뒤 확인할 사항</h2>
+<details><summary>보완자료를 요청받았어요</summary><p>요청서에 표시된 자료명, 필요한 기록 기간, 제출기한과 제출 방법을 확인하세요. 병원에 발급을 문의할 때 요청서를 함께 보여주면 필요한 자료를 확인하기 쉽습니다.</p></details>
+<details><summary>재판정 또는 갱신 안내를 받았어요</summary><p>통지서에 적힌 제도명과 신청 기한을 확인하세요. 기존 서류 사용 가능 여부와 새로 발급할 서류를 담당 기관에 확인한 뒤 진료 일정을 잡으세요.</p></details>
+<details><summary>결정 결과에 이의가 있어요</summary><p>결정 통지서에서 결과 사유와 불복 절차를 확인하세요. 접수기관, 기한, 제출 방법은 적용 제도에 따라 다르므로 통지서를 발급한 기관이나 가입한 보험회사의 안내를 확인하세요.</p></details>
+</section>
+<section id="sources" class="section"><p class="eyebrow">공식 자료</p><h2>기관별로 어디에 문의하나요?</h2><p class="muted">신청·심사, 급여 기준, 보조기기 상담을 담당하는 곳이 다릅니다.</p><div class="sources" id="agency-list"></div></section>
+<section class="section faq"><h2>자주 묻는 질문</h2>
+<details><summary>장애인등록을 하면 국민연금 장애연금도 받을 수 있나요?</summary><p>장애연금은 국민연금공단에 별도로 청구합니다. 공단은 초진일과 보험료 납부 요건, 국민연금법상 장애등급 등을 확인합니다. <a href="https://www.nps.or.kr/pnsinfo/ntpsklg/getOHAF0065M0.do">국민연금공단 장애연금 안내</a></p></details>
+<details><summary>같은 진단서를 여러 곳에 제출해도 되나요?</summary><p>제출기관마다 서식과 진단 시기, 첨부자료 기준이 다릅니다. 기존 서류를 활용할 수 있는 경우도 있으니 새로 발급받기 전에 해당 기관에 확인하세요.</p></details>
+<details><summary>보조기기를 먼저 구입해도 되나요?</summary><p>구입 전에 적용되는 지원제도와 품목별 절차를 확인하세요. 건강보험 장애인보조기기는 품목에 따라 사전 승인 등이 필요합니다. <a href="https://www.nhis.or.kr/static/html/wbma/c/wbmac0206_1.html">국민건강보험공단 급여 안내</a></p></details>
+</section>
+<section id="contact" class="section contact"><div><p class="eyebrow">사이트 운영 문의</p><h2>문의하기</h2><p>서식 링크 오류, 안내 내용 정정, 기능 개선 의견을 보내주세요.</p><a class="contact-address" href="mailto:rkstmtk@gmail.com">rkstmtk@gmail.com</a></div>
+<form id="contact-form">
+<label for="topic">문의 유형</label><select id="topic"><option>안내 내용 정정</option><option>서식·링크 오류</option><option>기능 개선 제안</option><option>기타 문의</option></select>
+<label for="message">문의 내용</label><textarea id="message" rows="4" maxlength="700" required placeholder="관련 페이지나 제도명과 문의 내용을 적어주세요." aria-describedby="contact-help"></textarea>
+<p id="contact-help">진단서나 주민등록번호 등 민감한 정보는 넣지 마세요. 기본 메일 앱에서 작성합니다. 메일 앱이 설정되어 있지 않으면 위 주소를 복사해 사용하세요.</p>
+<button class="primary" type="submit">이메일 작성하기</button>
+</form></section>
+</div></main>
+<footer><div class="wrap"><strong>장애·장해 신청 가이드</strong><p>제도와 서류를 살펴보는 정보 안내입니다. 실제 신청 요건과 제출 서류는 담당 기관의 최신 안내를 확인하세요.</p><div class="footer-links"><a href="about.html">사이트 소개·편집 원칙</a><a href="privacy.html">개인정보처리방침</a><a href="#contact">운영 문의</a><a href="#main">맨 위로</a></div></div></footer>
+</body></html>
